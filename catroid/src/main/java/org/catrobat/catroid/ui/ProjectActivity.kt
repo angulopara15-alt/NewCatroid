@@ -646,8 +646,9 @@ class ProjectActivity : BaseCastActivity() {
                 addLookFromUri(uri)
             }
             LOOK_FILE -> {
-                uri = data?.data
-                addLookFromUri(uri, Constants.JPEG_IMAGE_EXTENSION)
+                getSelectedUris(data).forEach { selectedUri ->
+                    addLookFromUri(selectedUri, Constants.JPEG_IMAGE_EXTENSION)
+                }
             }
             LOOK_CAMERA -> {
                 uri = ImportFromCameraLauncher(this).getCacheCameraUri()
@@ -801,7 +802,7 @@ class ProjectActivity : BaseCastActivity() {
             alertDialog.dismiss()
         }
         root.findViewById<View>(R.id.dialog_new_look_gallery).setOnClickListener {
-            ImportFromFileLauncher(this, "image/*", getString(R.string.select_look_from_gallery)).startActivityForResult(LOOK_FILE)
+            ImportFromFileLauncher(this, "image/*", getString(R.string.select_look_from_gallery), allowMultiple = true).startActivityForResult(LOOK_FILE)
             alertDialog.dismiss()
         }
         root.findViewById<View>(R.id.dialog_new_look_camera).setOnClickListener {

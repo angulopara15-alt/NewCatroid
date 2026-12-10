@@ -437,8 +437,9 @@ public class SpriteActivity extends BaseActivity {
 				addBackgroundFromUri(uri);
 				break;
 			case BACKGROUND_FILE:
-				uri = data.getData();
-				addBackgroundFromUri(uri, JPEG_IMAGE_EXTENSION);
+				for (Uri selectedUri : ImportLaunchersKt.getSelectedUris(data)) {
+					addBackgroundFromUri(selectedUri, JPEG_IMAGE_EXTENSION);
+				}
 				break;
 			case BACKGROUND_CAMERA:
 				uri = new ImportFromCameraLauncher(this).getCacheCameraUri();
@@ -455,8 +456,9 @@ public class SpriteActivity extends BaseActivity {
 				setUndoMenuItemVisibility(true);
 				break;
 			case LOOK_FILE:
-				uri = data.getData();
-				addLookFromUri(uri, JPEG_IMAGE_EXTENSION);
+				for (Uri selectedUri : ImportLaunchersKt.getSelectedUris(data)) {
+					addLookFromUri(selectedUri, JPEG_IMAGE_EXTENSION);
+				}
 				setUndoMenuItemVisibility(true);
 				break;
 			case LOOK_CAMERA:
@@ -894,7 +896,7 @@ public class SpriteActivity extends BaseActivity {
 			alertDialog.dismiss();
 		});
 		root.findViewById(R.id.dialog_new_look_gallery).setOnClickListener(view -> {
-			new ImportFromFileLauncher(this, "image/*", getString(R.string.select_look_from_gallery))
+			new ImportFromFileLauncher(this, "image/*", getString(R.string.select_look_from_gallery), true)
 					.startActivityForResult(BACKGROUND_FILE);
 			alertDialog.dismiss();
 		});
@@ -938,7 +940,7 @@ public class SpriteActivity extends BaseActivity {
 			alertDialog.dismiss();
 		});
 		root.findViewById(R.id.dialog_new_look_gallery).setOnClickListener(view -> {
-			new ImportFromFileLauncher(this, "image/*", getString(R.string.select_look_from_gallery))
+			new ImportFromFileLauncher(this, "image/*", getString(R.string.select_look_from_gallery), true)
 					.startActivityForResult(LOOK_FILE);
 			alertDialog.dismiss();
 		});

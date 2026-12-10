@@ -29,6 +29,7 @@ import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.ComponentName
 import android.content.Intent
+import android.content.ClipData
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import android.net.Uri
@@ -112,14 +113,17 @@ class ImportFormMediaLibraryLauncher(
     }
 }
 
-class ImportFromFileLauncher(
+class ImportFromFileLauncher @JvmOverloads constructor(
     private val activity: AppCompatActivity,
     private val type: String,
-    private val title: String
+    private val title: String,
+    private val allowMultiple: Boolean = false
 ) : ImportLauncher {
 
     override fun startActivityForResult(requestCode: Int) {
-        val intent = Intent(Intent.ACTION_GET_CONTENT).setType(type)
+        val intent = Intent(Intent.ACTION_GET_CONTENT).setType(type).apply {
+            if (allowMultiple) putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
+        }
         activity.startActivityForResult(Intent.createChooser(intent, title), requestCode)
     }
 }
@@ -183,4 +187,25 @@ class ImportFromLocalProjectListLauncher(
         intent.putExtra(ProjectListActivity.IMPORT_LOCAL_INTENT, title)
         activity.startActivityForResult(intent, requestCode)
     }
+}
+
+
+/**
+ * Returns every selected URI from Android's file picker.
+ * Supports both single-selection (data) and multi-selection (ClipData).
+ */
+fun getSelectedUris(data: Intent?): List<Uri> {
+    if (data == null) return emptyList()
+
+    val selectedUris = LinkedHashSet<Uri>()
+    data.data?.let(selectedUris::add)
+
+    val clipData: ClipData? = data.clipData
+    if (clipData != null) {
+        for (index in 0 until clipData.itemCount) {
+            clipData.getItemAt(index).uri?.let(selectedUris::add)
+        }
+    }
+
+    return selectedUris.toList()
 }
