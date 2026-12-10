@@ -2021,4 +2021,29 @@ necesita acceso de lectura y escritura a ella. Siempre puedes cambiar los permis
     <string formatted="false" name="undo_sort">Deshacer orden</string>
     <string formatted="false" name="sort">Ordenar</string>
     <string formatted="false" name="checkbox">checkbox</string>
+
+    <!-- Traducción añadida: módulos opcionales -->
+    <string name="modules_downloading_progress">Descargando y descomprimiendo: %d%%</string>
+    <string name="modules_first_launch_title">Módulos opcionales</string>
+    <string name="modules_settings_title">Administrar módulos (Python, QEMU, IA)</string>
+    <string name="modules_settings_desc">Descarga o elimina motores adicionales para ahorrar espacio</string>
+    <string name="module_status_installed">Instalado</string>
+    <string name="button_apply">Aplicar</string>
+    <string name="modules_skip_btn">Más tarde</string>
+    <string name="modules_updated_toast">Se actualizó la configuración de módulos</string>
+    <string name="modules_downloading_title">Descargando módulos…</string>
+    <string name="modules_download_success">¡Módulos instalados correctamente!</string>
+    <string name="modules_missing_for_project_title">Se necesitan módulos adicionales</string>
+    <string name="modules_missing_for_project_msg">Este proyecto usa bloques que necesitan los siguientes módulos:\n\n%s\n\n¿Quieres descargarlos ahora?</string>
+    <string name="modules_run_anyway_btn">Ejecutar de todos modos</string>
+    <string name="module_python_title">Python 3.12</string>
+    <string name="module_python_desc">Ejecuta scripts de Python, pip y bibliotecas científicas</string>
+    <string name="module_qemu_title">QEMU (x86_64)</string>
+    <string name="module_qemu_desc">Emulación de máquinas virtuales y pantalla VNC</string>
+    <string name="module_onnx_title">Entorno de ejecución ONNX</string>
+    <string name="module_onnx_desc">Ejecuta modelos de redes neuronales importados en formato .onnx</string>
+    <string name="module_mnn_title">Motor MNN</string>
+    <string name="module_mnn_desc">Necesario para el autocompletado de código de Kove AI</string>
+    <string name="module_compiler_title">Compilador Java/DEX</string>
+    <string name="module_compiler_desc">Bibliotecas SDK para compilar código Java durante la ejecución</string>
 </resources>
