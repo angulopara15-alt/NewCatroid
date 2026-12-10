@@ -1999,4 +1999,340 @@ necesita acceso de lectura y escritura a ella. Siempre puedes cambiar los permis
     <string name="brick_apply_3d_torque_x">X</string>
     <string name="brick_apply_3d_torque_y">Y</string>
     <string name="brick_apply_3d_torque_z">Z</string>
+    <string name="brick_if_then">entonces</string>
+    <string name="dialog_delete_else_if_title">¿Eliminar rama?</string>
+    <string name="dialog_delete_else_if_message">¿Seguro que quieres eliminar esta rama «si no, si» y sus bloques?</string>
+    <string name="brick_else_if">Si no, si</string>
+    <string name="brick_add_else_if">+ condición</string>
+    <string name="brick_set_pen_property_title">Configurar lápiz</string>
+    <string name="brick_set_pen_property_to">Valor</string>
+    <string name="brick_pen_draw_line">Dibujar línea desde X</string>
+    <string name="brick_pen_draw_line_y1">Y</string>
+    <string name="brick_pen_draw_line_x2">hasta X</string>
+    <string name="brick_pen_draw_line_y2">Y</string>
+    <string name="brick_pen_thickness">Grosor</string>
+    <string name="brick_pen_draw_triangle">Triángulo X1</string>
+    <string name="brick_pen_triangle_y1">Y1</string>
+    <string name="brick_pen_triangle_x2">X2</string>
+    <string name="brick_pen_triangle_y2">Y2</string>
+    <string name="brick_pen_triangle_x3">X3</string>
+    <string name="brick_pen_triangle_y3">Y3</string>
+    <string name="brick_pen_fill">Relleno (1/0)</string>
+    <string name="brick_pen_draw_rect">Rectángulo X</string>
+    <string name="brick_pen_rect_y">Y</string>
+    <string name="brick_pen_rect_w">Ancho</string>
+    <string name="brick_pen_rect_h">Alto</string>
+    <string name="brick_pen_draw_circle">Arco/círculo X</string>
+    <string name="brick_pen_circle_y">Y</string>
+    <string name="brick_pen_circle_radius">Radio</string>
+    <string name="brick_pen_circle_start_angle">Ángulo</string>
+    <string name="brick_pen_circle_sweep_angle">Arco (°)</string>
+    <string name="brick_pen_clear_color">Borrar con color</string>
+    <string name="brick_pen_clear_alpha">Transparencia (%)</string>
+    <string name="brick_pen_flush">Actualizar pantalla</string>
+    <string name="brick_set_text_property_title">Configurar texto</string>
+    <string name="brick_set_text_property_to">Valor</string>
+    <string name="formula_editor_operator_concat" formatted="false"> .. </string>
+    <string name="formula_char_to_unicode" formatted="false">char_to_unicode</string>
+    <string name="formula_char_to_unicode_param" formatted="false">('A')</string>
+    <string name="formula_unicode_to_char" formatted="false">unicode_to_char</string>
+    <string name="formula_unicode_to_char_param" formatted="false">(65)</string>
+    <string name="formula_unescape_utf" formatted="false">unescape_utf</string>
+    <string name="formula_unescape_utf_param" formatted="false">('\u0430')</string>
+    <string name="formula_pt_sample" formatted="false">PT_sample_action</string>
+    <string name="formula_pt_sample_param" formatted="false">('tensor')</string>
+    <string name="pt_zero_grad" formatted="false">Borrar gradientes (Zero Grad)</string>
+    <string formatted="false" name="pt_layer_linear">Capa lineal</string>
+    <string formatted="false" name="pt_layer_linear_in">Tensor de entrada</string>
+    <string formatted="false" name="pt_layer_linear_out">Tensor de salida</string>
+    <string formatted="false" name="pt_layer_linear_in_f">Características de entrada</string>
+    <string formatted="false" name="pt_layer_linear_out_f">Características de salida</string>
+    <string name="brick_replace_3d_model_title">Reemplazar modelo 3D</string>
+    <string name="brick_replace_3d_model_object">ID del objeto</string>
+    <string name="brick_replace_3d_model_model">Archivo del modelo</string>
+    <string name="project_options_disable_scientific_notation">Desactivar la notación científica para los números</string>
+    <string name="debug_menu_start_record">Iniciar registro de actividad</string>
+    <string name="debug_menu_stop_record">Detener y exportar informe</string>
+    <string name="share_report_title">Compartir informe de depuración</string>
+    <string name="log_recording_started">El registro de actividad se inició correctamente en segundo plano</string>
+    <string name="search_files_hint">Buscar archivos...</string>
+    <string name="no_files_found">No se encontraron archivos en el proyecto</string>
+    <string name="dialog_project_files_title">Archivos del proyecto</string>
+    <string name="apk_build_error_invalide_package">Nombre de paquete no válido. Debe contener al menos dos segmentos separados por un punto (por ejemplo, com.ejemplo.app). Cada segmento debe comenzar con una letra latina y no puede coincidir con una palabra reservada de Java.</string>
+    <string formatted="false" name="brick_play_spritesheet_title">Reproducir hoja de sprites</string>
+    <string formatted="false" name="brick_play_spritesheet_grid">Cuadrícula (filas x columnas)</string>
+    <string formatted="false" name="brick_play_spritesheet_row">Índice de fila (desde 0)</string>
+    <string formatted="false" name="brick_play_spritesheet_frames">Cantidad de fotogramas</string>
+    <string formatted="false" name="brick_play_spritesheet_speed">Duración de cada fotograma (s)</string>
+    <string formatted="false" name="brick_stop_spritesheet_title">Detener hoja de sprites</string>
+    <string formatted="false" name="brick_play_gif_title">Reproducir GIF (archivo del proyecto)</string>
+    <string formatted="false" name="brick_stop_gif_title">Detener GIF</string>
+    <string name="brick_set_corner_offsets_title">Configurar desplazamientos de las esquinas</string>
+    <string name="brick_set_corner_offsets_top_left">Superior izquierda (X, Y)</string>
+    <string name="brick_set_corner_offsets_top_right">Superior derecha (X, Y)</string>
+    <string name="brick_set_corner_offsets_bottom_right">Inferior derecha (X, Y)</string>
+    <string name="brick_set_corner_offsets_bottom_left">Inferior izquierda (X, Y)</string>
+    <string name="analysis_unused_broadcast_sent">El mensaje «%1$s» se envía, pero ningún guion lo recibe. Es posible que haya un error de escritura o que hayas olvidado crear un bloque «Al recibir».</string>
+    <string name="analysis_too_many_commented_bricks">Hay demasiados bloques comentados en este guion (%1$d). Se recomienda eliminarlos para mantener el proyecto ordenado.</string>
+    <string formatted="false" name="brick_share_title">Compartir</string>
+    <string formatted="false" name="formula_md5">md5</string>
+    <string formatted="false" name="formula_md5_param">('texto')</string>
+    <string formatted="false" name="formula_sha256">sha256</string>
+    <string formatted="false" name="formula_sha256_param">('texto')</string>
+    <string formatted="false" name="formula_file_md5">file_md5</string>
+    <string formatted="false" name="formula_file_md5_param">('nombre_archivo')</string>
+    <string formatted="false" name="formula_file_sha256">file_sha256</string>
+    <string formatted="false" name="formula_file_sha256_param">('nombre_archivo')</string>
+    <string formatted="false" name="brick_base64_to_file_title">Guardar Base64 en un archivo</string>
+    <string formatted="false" name="brick_base64_to_file_string">Cadena Base64</string>
+    <string formatted="false" name="brick_base64_to_file_dest">Guardar con el nombre de archivo</string>
+    <string formatted="false" name="formula_file_to_base64">file_to_base64</string>
+    <string formatted="false" name="formula_file_to_base64_param">('nombre_archivo')</string>
+    <string formatted="false" name="brick_when_cloned_with_name_title">Al comenzar como clon</string>
+    <string formatted="false" name="fast2d_set_gravity">Establecer gravedad</string>
+    <string formatted="false" name="fast2d_gravity_x_param">Gravedad X</string>
+    <string formatted="false" name="fast2d_gravity_y_param">Gravedad Y</string>
+    <string name="preference_title_accessibility_interface_scale">Escala de la interfaz</string>
+    <string name="preference_description_accessibility_interface_scale">Cambia el tamaño de los bloques, los menús y el texto que contienen</string>
+    <string name="formula_get_object_name" formatted="false">get_object_name</string>
+    <string name="importing_project_dialog_msg">Importando proyecto, espera…</string>
+    <string name="brick_object_look_at_correct_object">Punto del objeto (espacio del mundo)</string>
+    <string name="brick_object_look_at_correct_to">hacia el punto</string>
+    <string name="orientation_portrait">Vertical</string>
+    <string name="orientation_landscape">Horizontal</string>
+    <string name="orientation_sensor">Automática/sensor</string>
+    <string name="perm_auto_recommended">Permisos detectados automáticamente (recomendado)</string>
+    <string name="perm_customize_manually">Personalizar manualmente</string>
+    <string name="perm_internet_short">Internet</string>
+    <string name="perm_storage_short">Almacenamiento</string>
+    <string name="perm_camera_short">Cámara</string>
+    <string name="perm_audio_short">Micrófono</string>
+    <string name="perm_location_short">Ubicación</string>
+    <string name="perm_bluetooth_short">Bluetooth</string>
+    <string name="perm_nfc_short">NFC</string>
+    <string name="perm_vibrate_short">Vibración</string>
+    <string name="perm_overlay_short">Superposición</string>
+    <string name="perm_background_short">Ejecución en segundo plano</string>
+    <string name="success_key_generated">La clave se generó y guardó correctamente.</string>
+    <string name="error_key_failed">No se pudo generar el archivo de clave.</string>
+    <string name="apk_builder_title">Configuración de compilación del APK</string>
+    <string name="step_format">Paso %1$d de 4: %2$s</string>
+    <string name="step_basic">General</string>
+    <string name="step_modules">Módulos y CPU</string>
+    <string name="step_permissions">Permisos</string>
+    <string name="step_signature">Firma</string>
+    <string name="build_app_name">Nombre de la aplicación</string>
+    <string name="build_package_name">ID del paquete</string>
+    <string name="build_version_name">Nombre de la versión</string>
+    <string name="build_version_code">Código de versión</string>
+    <string name="build_template">Versión de la plantilla APK</string>
+    <string name="build_orientation">Orientación de pantalla</string>
+    <string name="build_modules_title">Activar módulos y motores</string>
+    <string name="build_cpu_archs">Arquitecturas del procesador</string>
+    <string name="build_permissions_title">Permisos de la aplicación</string>
+    <string name="build_signature_title">Firma digital (keystore)</string>
+    <string name="build_auto_debug">Keystore de depuración automático</string>
+    <string name="build_custom_keystore">Usar un keystore existente</string>
+    <string name="build_generate_new_title">Generar un keystore nuevo</string>
+    <string name="build_gen_alias">Nuevo alias de clave</string>
+    <string name="build_gen_pass">Nueva contraseña de clave</string>
+    <string name="build_gen_owner">Nombre completo del propietario (CN)</string>
+    <string name="build_btn_generate_save">Generar y guardar archivo keystore</string>
+    <string name="build_select_keystore">Seleccionar archivo keystore (.jks/.p12)</string>
+    <string name="build_key_alias">Alias de la clave</string>
+    <string name="build_key_pass">Contraseña del keystore/clave</string>
+    <string name="btn_back">Atrás</string>
+    <string name="btn_next">Siguiente</string>
+    <string name="btn_build">Compilar</string>
+    <string name="perm_internet">Acceso a Internet (INTERNET)</string>
+    <string name="perm_storage">Acceso al almacenamiento (STORAGE)</string>
+    <string name="perm_camera">Uso de la cámara (CAMERA)</string>
+    <string name="perm_audio">Grabar audio (RECORD_AUDIO)</string>
+    <string name="perm_location">Ubicación (GPS / LOCATION)</string>
+    <string name="perm_bluetooth">Conexión Bluetooth</string>
+    <string name="perm_nfc">Conexión NFC</string>
+    <string name="perm_vibrate">Vibración del dispositivo (VIBRATE)</string>
+    <string name="perm_overlay">Superposición del sistema (SYSTEM_ALERT)</string>
+    <string name="perm_background">Servicio en segundo plano (FOREGROUND_SERVICE)</string>
+    <string name="lib_python_engine">Motor de Python</string>
+    <string name="lib_qemu_vm">Máquina virtual QEMU</string>
+    <string name="lib_compiler">ECJ / D8 (compilación de Java/Python)</string>
+    <string name="lib_ml_kit">ML Kit (aprendizaje automático)</string>
+    <string name="lib_onnx">Entorno de ejecución ONNX</string>
+    <string name="lib_mnn">Motor MNN</string>
+    <string name="arch_arm64">ARM64 (arm64-v8a)</string>
+    <string name="arch_armv7">ARMv7 (armeabi-v7a)</string>
+    <string name="downloading_template">Descargando plantilla APK...</string>
+    <string name="downloading_template_progress">Descargando plantilla... %1$d%%</string>
+    <string name="preparing_project">Limpiando los datos guardados y preparando el proyecto...</string>
+    <string name="preparing_apk_structure">Preparando la estructura del APK...</string>
+    <string name="customizing_apk">Personalizando y optimizando el APK...</string>
+    <string name="signing_apk">Firmando el APK...</string>
+    <string name="error_download_template">No se pudo descargar la plantilla APK.</string>
+    <string name="error_build_optimization">Error durante la compilación y optimización.</string>
+    <string name="error_signing_apk">No se pudo firmar el APK compilado.</string>
+    <string name="success_build">Compilación completada correctamente.</string>
+    <string name="share_apk_title">Guardar APK compilado: %1$s</string>
+    <string name="no_file_selected">No se seleccionó ningún archivo</string>
+    <string name="keystore_loaded">Archivo keystore cargado.</string>
+    <string name="error_load_keystore">No se pudo cargar el archivo keystore: %1$s</string>
+    <string name="error_loading_key">Error al cargar la clave</string>
+    <string name="generated_path_label">Creado y seleccionado</string>
+    <string name="error_fill_required">Debes completar todos los campos generales.</string>
+    <string name="error_select_template">Selecciona una plantilla.</string>
+    <string name="error_fill_keystore">Completa todos los campos del keystore personalizado.</string>
+    <string name="error_fill_generation">Completa todos los campos para generar una clave.</string>
+    <string name="error_key_generation_needed">Primero genera y guarda tu clave con el botón de arriba.</string>
+    <string name="fetching_templates">Obteniendo la lista de plantillas...</string>
+    <string name="error_fetch_templates">No se pudo cargar la lista de plantillas (error de red).</string>
+    <string name="error_no_arch">Selecciona al menos una arquitectura de procesador.</string>
+    <string-array name="brick_shader_presets">
+        <item>Onda de choque</item>
+        <item>Glitch</item>
+        <item>Abultamiento / Lente</item>
+        <item>Resplandor</item>
+        <item>Niebla 2D</item>
+        <item>Pixelar</item>
+        <item>Color / Sepia</item>
+    </string-array>
+    <string-array name="particle_buffer_modes">
+        <item>Pantalla y búfer</item>
+        <item>Solo búfer</item>
+        <item>Solo pantalla</item>
+    </string-array>
+    <string-array name="particle_properties_array">
+        <item>Tasa de emisión</item>
+        <item>Velocidad</item>
+        <item>Ángulo</item>
+        <item>Gravedad X</item>
+        <item>Gravedad Y</item>
+        <item>Aceleración radial</item>
+        <item>Aceleración tangencial</item>
+        <item>Fricción</item>
+        <item>Alfa</item>
+        <item>Color R</item>
+        <item>Color G</item>
+        <item>Color B</item>
+        <item>Capa (índice Z)</item>
+        <item>Ancho de partícula (Escala X)</item>
+        <item>Alto de partícula (Escala Y)</item>
+    </string-array>
+    <string-array name="particle_stop_modes">
+        <item>Gradualmente</item>
+        <item>Inmediatamente</item>
+    </string-array>
+    <string-array name="brick_pen_properties">
+        <item>Capa (índice Z)</item>
+        <item>Transparencia (%)</item>
+        <item>Modo de mezcla (0-Normal, 1-Brillo, 2-Borrador)</item>
+        <item>Actualización automática (0-Desactivada, 1-Activada)</item>
+    </string-array>
+    <string-array name="brick_text_properties">
+        <item>Posición X</item>
+        <item>Posición Y</item>
+        <item>Tamaño (%)</item>
+        <item>Ancho (%)</item>
+        <item>Alto (%)</item>
+        <item>Color (#HEX)</item>
+        <item>Rotación</item>
+        <item>Capa</item>
+        <item>Transparencia (%)</item>
+        <item>Alineación (0-2)</item>
+        <item>Texto</item>
+        <item>Archivo de fuente</item>
+    </string-array>
+    <string name="notification_moderation_channel">Estado de moderación del proyecto</string>
+    <string name="notification_moderation_approved_title">¡Proyecto aprobado!</string>
+    <string name="notification_moderation_approved_body">Tu proyecto \"%1$s\" superó correctamente la moderación y ¡ya está publicado!</string>
+    <string name="notification_moderation_rejected_title">Proyecto rechazado</string>
+    <string name="notification_moderation_rejected_body">Tu proyecto \"%1$s\" fue rechazado. Motivo: %2$s</string>
+    <string name="community_download_already_active">¡Ya hay otra descarga en curso!</string>
+    <string name="community_publish_error_no_cover_title">Falta la imagen de portada</string>
+    <string name="community_publish_error_no_cover">Para publicar, tu proyecto debe tener una imagen de portada. Primero añade una captura de pantalla o un icono personalizado con la opción \'Cambiar icono\' que aparece abajo.</string>
+    <string name="community_publish_rules_link">Al publicar, aceptas las reglas de la comunidad</string>
+    <string name="genre_Action">Acción</string>
+    <string name="genre_Adventure">Aventura</string>
+    <string name="genre_Arcade">Arcade</string>
+    <string name="genre_Casual">Casual</string>
+    <string name="genre_Platformer">Plataformas</string>
+    <string name="genre_Puzzle">Rompecabezas</string>
+    <string name="genre_RPG">RPG</string>
+    <string name="genre_Racing">Carreras</string>
+    <string name="genre_Shooter">Disparos</string>
+    <string name="genre_Simulation">Simulación</string>
+    <string name="genre_Sports">Deportes</string>
+    <string name="genre_Strategy">Estrategia</string>
+    <string name="genre_Fighting">Lucha</string>
+    <string name="genre_Survival">Supervivencia</string>
+    <string name="genre_Stealth">Sigilo</string>
+    <string name="genre_Roguelike">Roguelike</string>
+    <string name="genre_Sandbox">Mundo abierto</string>
+    <string name="genre_Tower_Defense">Defensa de torres</string>
+    <string name="genre_MMO">MMO</string>
+    <string name="genre_MOBA">MOBA</string>
+    <string name="genre_Indie">Independiente</string>
+    <string name="genre_Retro">Retro</string>
+    <string name="genre_Pixel_Art">Arte pixelado</string>
+    <string name="genre_VR">Realidad virtual</string>
+    <string name="genre_Multiplayer">Multijugador</string>
+    <string name="genre_Singleplayer">Un jugador</string>
+    <string name="genre_Co_op">Cooperativo</string>
+    <string name="genre_Educational">Educativo</string>
+    <string name="genre_Music">Música</string>
+    <string name="genre_Card">Cartas</string>
+    <string name="genre_Fantasy">Fantasía</string>
+    <string name="genre_Sci_Fi">Ciencia ficción</string>
+    <string name="genre_Horror">Terror</string>
+    <string name="genre_Cyberpunk">Cyberpunk</string>
+    <string name="genre_Post_apocalyptic">Posapocalíptico</string>
+    <string name="genre_Steampunk">Steampunk</string>
+    <string name="genre_Anime">Anime</string>
+    <string name="genre_Cartoon">Dibujos animados</string>
+    <string name="genre_Realistic">Realista</string>
+    <string name="genre_Mystery">Misterio</string>
+    <string name="genre_Romance">Romance</string>
+    <string name="genre_Comedy">Comedia</string>
+    <string name="genre_Thriller">Suspenso</string>
+    <string name="genre_Historical">Histórico</string>
+    <string name="genre_Drama">Drama</string>
+    <string name="genre_Other">Otro</string>
+    <string name="community_publish_btn">Publicar en la comunidad</string>
+    <string name="community_publish_title">Publicar proyecto</string>
+    <string name="community_publish_desc_hint">Descripción del proyecto (se admite Markdown)</string>
+    <string name="community_publish_genres">Elige los géneros (máximo 5)</string>
+    <string name="community_publish_start">Publicar</string>
+    <string name="community_publish_auth_required">Inicio de sesión obligatorio</string>
+    <string name="community_publish_auth_desc">Inicia sesión en tu cuenta antes de publicar proyectos.</string>
+    <string name="community_stage_zipping">Etapa 1/4: preparando el paquete del proyecto...</string>
+    <string name="community_stage_captcha">Etapa 2/4: verificando el CAPTCHA...</string>
+    <string name="community_stage_uploading">Etapa 3/4: subiendo partes: %1$d%%</string>
+    <string name="community_stage_finishing">Etapa 4/4: analizando la moderación...</string>
+    <string name="community_stage_success">Moderación pendiente</string>
+    <string name="community_stage_success_desc">El proyecto se ha subido y está esperando revisión.</string>
+    <string name="community_download_title">Descargando proyecto</string>
+    <string name="community_downloading_files">Descargando archivos...</string>
+    <string name="community_saving_to_cache">Guardando el archivo comprimido en la caché...</string>
+    <string name="community_importing_files">Importando archivos a NewCatroid...</string>
+    <string name="community_import_completed">Importación completada</string>
+    <string name="community_project_ready">El proyecto está listo para usar.</string>
+    <string name="community_open_btn">Abrir</string>
+    <string name="community_error_zip_damaged">Error: el archivo descargado está dañado o el servidor lo ha bloqueado</string>
+    <string name="community_error_unzip">Error al descomprimir: %1$s</string>
+    <string name="community_error_server_rejected">El servidor rechazó la solicitud: %1$s</string>
+    <string name="community_error_network">Error de red: %1$s</string>
+    <string name="community_login_title">Iniciar sesión en la comunidad</string>
+    <string name="community_register_title">Registrarse en la comunidad</string>
+    <string name="community_login_hint">Nombre de usuario o correo electrónico</string>
+    <string name="community_email_hint">Dirección de correo electrónico</string>
+    <string name="community_password_hint">Contraseña</string>
+    <string name="community_login_btn">Iniciar sesión</string>
+    <string name="community_register_btn">Registrarse</string>
+    <string name="community_no_account_hint">¿No tienes una cuenta? Regístrate</string>
+    <string name="community_have_account_hint">¿Ya tienes una cuenta? Inicia sesión</string>
+    <string name="community_error_empty_fields">Completa todos los campos</string>
+    <string name="community_error_empty_email">Indica un correo electrónico para registrarte</string>
+    <string name="community_error_config_failed">No se pudo cargar la configuración del servidor</string>
+    <string name="community_captcha_cancelled">Se canceló la verificación del CAPTCHA</string>
+    <string name="community_error_template">Error: %1$s</string>
+    <string name="community_register_success">¡Registro completado! Verifica tu correo electrónico.</string>
 </resources>
